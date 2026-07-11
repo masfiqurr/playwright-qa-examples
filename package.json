@@ -1,0 +1,25 @@
+{
+  "name": "playwright-qa-examples",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Public Playwright QA examples by Md Masfiqur Rahman — smoke, UI, and API test patterns.",
+  "author": "Md Masfiqur Rahman",
+  "license": "MIT",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report"
+  },
+  "keywords": [
+    "playwright",
+    "qa",
+    "test-automation",
+    "software-testing",
+    "api-testing",
+    "e2e"
+  ],
+  "devDependencies": {
+    "@playwright/test": "^1.57.0"
+  }
+}
